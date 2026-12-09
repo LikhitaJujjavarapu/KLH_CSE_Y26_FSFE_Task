@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Six-Day Sports Timetable</title>
+    <style>
+        table {
+            width: 90%;
+            border-collapse: collapse;
+            text-align: center;
+        }
+        th, td {
+            border: 2px solid #333;
+            padding: 12px;
+        }
+        th {
+            background-color: #234E70;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background-color: #EAF3F8;
+        }
+        tr:nth-child(odd) {
+            background-color: #F7FAFC;
+        }
+        .break {
+            background-color: #FFE5A3;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h2>Sports Academy Training Timetable</h2>
+
+    <table>
+        <tr>
+            <th>Day</th>
+            <th>Session 1</th>
+            <th>Session 2</th>
+            <th>Break</th>
+            <th>Session 3</th>
+        </tr>
+        <tr>
+            <td>Monday</td>
+            <td>Cricket</td>
+            <td>Football</td>
+            <td class="break" rowspan="6">11:00–11:30 AM</td>
+            <td>Badminton</td>
+        </tr>
+        <tr>
+            <td>Tuesday</td>
+            <td>Football</td>
+            <td>Basketball</td>
+            <td>Cricket</td>
+        </tr>
+        <tr>
+            <td>Wednesday</td>
+            <td>Badminton</td>
+            <td>Cricket</td>
+            <td>Football</td>
+        </tr>
+        <tr>
+            <td>Thursday</td>
+            <td>Basketball</td>
+            <td>Badminton</td>
+            <td>Cricket</td>
+        </tr>
+        <tr>
+            <td>Friday</td>
+            <td>Cricket</td>
+            <td>Basketball</td>
+            <td>Football</td>
+        </tr>
+        <tr>
+            <td>Saturday</td>
+            <td>Football</td>
+            <td>Badminton</td>
+            <td>Basketball</td>
+        </tr>
+    </table>
+</body>
+</html>
